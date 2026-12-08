@@ -2,15 +2,11 @@
 
 ![header](https://capsule-render.vercel.app/api?type=waving&color=0080ff&text=%20woojin%20%20&height=200&fontSize=90&fontColor=ffffff)
   
-<h3>✨Me✨</h3>
+
 <br>
 <br>
 
-안녕하세요! 저는 프론트엔드 개발자입니다.
-
-제 메인 기술스택은 HTML, CSS, JavaScript 그리고 React 입니다.
-
-중요한 것은 꺽이지 않는 마음을 모토삼아 1일 1커밋을 하도록 노력하고 있습니다. 😉 
+안녕하세요! 😉 
 <br>
 <br>
 <br>
